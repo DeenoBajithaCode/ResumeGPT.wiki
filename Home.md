@@ -1,7 +1,5 @@
 Welcome to the ResumeGPT wiki!
 <html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Awesome — here's a <strong>GitHub README-style article</strong> you can use for your project homepage. It summarizes the <strong>technologies used</strong>, <strong>what you learned</strong>, and <strong>what users can expect</strong> from ResumeGPT. You can tweak it further, but this will make a great first impression on your repo.</p>
 <hr>
 <h1>📄 ResumeGPT – AI-Powered Resume Analyzer</h1>
 <p><strong>ResumeGPT</strong> is a Django-based web application that lets users upload resumes (PDF or plain text) and receive AI-powered feedback on grammar, clarity, and relevance to a given job description — all thanks to OpenAI's GPT model.</p>
